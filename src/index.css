@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Cinzel+Decorative:wght@700;900&display=swap');
+
+:root {
+  --bg-primary: #000000;
+  --text-primary: #FFFFFF;
+  --accent-glow: #FFA500;
+  
+  --font-ui: 'Geist', sans-serif;
+  --font-hero: 'Cinzel Decorative', cursive; /* Blackletter proxy */
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  margin: 0;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-ui);
+  overscroll-behavior: none;
+}
+
+/* Hide scrollbar for a seamless cinematic feel */
+::-webkit-scrollbar {
+  display: none;
+}
+
+.glow-btn {
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  background: transparent;
+  color: #fff;
+  padding: 0.5rem 1.5rem;
+  border-radius: 4px;
+  text-transform: uppercase;
+  font-family: var(--font-ui);
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(255, 165, 0, 0.4);
+  transition: box-shadow 0.3s ease;
+}
+
+.glow-btn:hover {
+  box-shadow: 0 0 30px rgba(255, 165, 0, 0.8);
+}
